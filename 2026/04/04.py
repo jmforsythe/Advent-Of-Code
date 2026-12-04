@@ -1,0 +1,1 @@
+print((text := open("input.txt").read().splitlines()) and sum((f := lambda s: next(period for period in range(1, len(s)+1) if all(len(lot)<=1 for lot in [set([c for c in s[i::period] if c!="?"]) for i in range(period)])))(line) for line in text), f("".join(text)), sep="\n")
